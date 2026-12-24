@@ -33,13 +33,6 @@ I like building things, figuring out why they break, and making them work better
 | **[Export Triage Agent](https://github.com/somwas/export-triage-agent)** *(in development)* | Evidence-based support investigation, retry replay, deterministic baselines, and evaluation against synthetic cases. | Python |
 | **[Microservice Architecture](https://github.com/somwas/Microservice-architecture-project)** | A study of asynchronous media conversion using a gateway, message queues, workers, and notification services. | Python, RabbitMQ, MongoDB, Docker, Kubernetes |
 
-## How I think about engineering
-
-- Understand the problem before writing the code.
-- Think beyond the happy path: make failures observable and recovery predictable.
-- Measure outcomes rather than making assumptions.
-- Build things other engineers can understand and maintain.
-
 ---
 
 *Building habits, not just chasing goals.*

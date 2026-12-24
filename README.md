@@ -1,7 +1,7 @@
-<h1 align="center">Samruddhi Somwanshi</h1>
-
-<p align="center"><strong>Software Engineer | Backend · Full Stack · Applied AI</strong></p>
-<p align="center">Building reliable systems, useful developer tools, and intelligent applications.</p>
+<p align="center">
+  <img src="./terminal-banner.png" alt="Samruddhi Somwanshi — Software Engineer | Backend, Full Stack and Applied AI" width="860" />
+</p>
+<p align="center"><em>Nothing like a quiet morning and Java. ☕</em></p>
 
 <p align="center">
   <a href="https://samruddhisomwanshi.com"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
@@ -10,11 +10,11 @@
 
 ---
 
-## About me
+## A little about me
 
 I'm a software engineer with experience at Goldman Sachs and a Master's in Computer Science from San Diego State University. My work spans backend services, full-stack development, distributed systems, developer platforms, search infrastructure, and AI integrations.
 
-I enjoy taking a problem from design and implementation through testing, deployment, and production support. I'm particularly interested in building systems that are **reliable, observable, and easy to maintain**.
+I like building things, figuring out why they break, and making them work better. I enjoy taking a problem all the way from design to deployment and production support, with a focus on **reliable, observable, and maintainable software**.
 
 ## Engineering toolkit
 
@@ -26,9 +26,11 @@ I enjoy taking a problem from design and implementation through testing, deploym
 | **Data & Messaging** | PostgreSQL, DynamoDB, Redis, Celery |
 | **Cloud & Reliability** | AWS, Docker, CI/CD, CloudWatch, Cypress, GitHub Actions |
 
-## Featured projects
+## From my engineering playground
 
 ### [BrowseVerdict](https://github.com/somwas/BrowseVerdict) — Autonomous Browser Testing
+
+**Can an AI-driven browser test actually prove that it worked?**
 
 An offline-first web testing platform that executes browser scenarios, independently verifies application outcomes, and captures evidence to explain each result.
 
@@ -51,12 +53,13 @@ An offline-first web testing platform that executes browser scenarios, independe
 | **[Export Triage Agent](https://github.com/somwas/export-triage-agent)** *(in development)* | Evidence-based support investigation, retry replay, deterministic baselines, and evaluation against synthetic cases. | Python |
 | **[Microservice Architecture](https://github.com/somwas/Microservice-architecture-project)** | A study of asynchronous media conversion using a gateway, message queues, workers, and notification services. | Python, RabbitMQ, MongoDB, Docker, Kubernetes |
 
-## What I explore
+## How I think about engineering
 
-- Designing APIs and distributed workflows with clear contracts and failure handling.
-- Developing AI-enabled applications with measurable outcomes and meaningful evaluations.
-- Making software easier to operate through testing, automation, and observability.
+- Understand the problem before writing the code.
+- Think beyond the happy path: make failures observable and recovery predictable.
+- Measure outcomes rather than making assumptions.
+- Build things other engineers can understand and maintain.
 
 ---
 
-<p align="center">Explore more of my work at <a href="https://samruddhisomwanshi.com"><strong>samruddhisomwanshi.com</strong></a>.</p>
+<p align="center"><em>Building habits, not just chasing goals.</em></p>

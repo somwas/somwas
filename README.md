@@ -19,10 +19,11 @@ I like building things, figuring out why they break, and making them work better
 | Domain | Technologies & practices |
 | :--- | :--- |
 | **Backend & APIs** | Java, Go, Python, Spring Boot, REST, gRPC |
-| **Full Stack** | React, TypeScript, JavaScript, HTML, CSS |
-| **Applied AI & Search** | MCP, LangChain, LLM integration, RAG, Vespa |
-| **Data & Messaging** | PostgreSQL, DynamoDB, Redis, Celery |
-| **Cloud & Reliability** | AWS, Docker, CI/CD, CloudWatch, Cypress, GitHub Actions |
+| **Full Stack** | React, Next.js, TypeScript, JavaScript, HTML, CSS |
+| **Applied AI & Search** | MCP, LangChain, LLM integration, RAG, Vespa, OpenSearch |
+| **Data & Messaging** | PostgreSQL, DynamoDB, Redis, Apache Kafka, Celery |
+| **Cloud & DevOps** | AWS, Docker, Kubernetes, Terraform, CI/CD, GitHub Actions |
+| **Observability & Testing** | OpenTelemetry, Prometheus, Grafana, CloudWatch, Cypress |
 
 ## From my engineering playground
 

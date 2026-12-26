@@ -3,8 +3,7 @@
 **Software Engineer · Backend · Full Stack · Applied AI**
 
 - Engineering experience at Goldman Sachs
-- Bachelor's in Computer Engineering
-- Master's in Computer Science
+- Master's in Computer Science · Bachelor's in Computer Engineering
 
 **[Portfolio](https://samruddhisomwanshi.com)** · **[LinkedIn](https://www.linkedin.com/in/samruddhi30/)**
 

@@ -2,8 +2,6 @@
 
 **Software Engineer | Backend · Full Stack · Applied AI**
 
-*Nothing like a quiet morning and Java. ☕*
-
 **[Portfolio](https://samruddhisomwanshi.com)** · **[LinkedIn](https://www.linkedin.com/in/samruddhi30/)**
 
 ---
@@ -33,7 +31,3 @@ I like building things, figuring out why they break, and making them work better
 | **[Summit Booking Assistant](https://github.com/somwas/Booking-Agent)** | Full-stack scheduling demo with transactional booking, availability rules, API validation, tests, and CI. [Try the demo](https://summit-booking-assistant-somwas.onrender.com) | React, FastAPI, SQLite, Docker |
 | **[Export Triage Agent](https://github.com/somwas/export-triage-agent)** *(in development)* | Evidence-based support investigation, retry replay, deterministic baselines, and evaluation against synthetic cases. | Python |
 | **[Microservice Architecture](https://github.com/somwas/Microservice-architecture-project)** | A study of asynchronous media conversion using a gateway, message queues, workers, and notification services. | Python, RabbitMQ, MongoDB, Docker, Kubernetes |
-
----
-
-*Building habits, not just chasing goals.*

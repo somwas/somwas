@@ -3,10 +3,10 @@
 **Software Engineer · Backend · Full Stack · Applied AI**
 
 - Engineering experience at Goldman Sachs
-- M.S. Computer Science — San Diego State University
-- Things I like working on: developer tools, distributed systems, search, and AI integrations
+- Bachelor's in Computer Engineering
+- Master's in Computer Science
 
-**[Portfolio](https://samruddhisomwanshi.com)** · **[LinkedIn](https://www.linkedin.com/in/samruddhi30/)** · **[Elsewhere](https://www.samruddhisomwanshi.com/elsewhere)**
+**[Portfolio](https://samruddhisomwanshi.com)** · **[LinkedIn](https://www.linkedin.com/in/samruddhi30/)**
 
 ## Open source
 
